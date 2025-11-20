@@ -1,0 +1,223 @@
+/* General */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: blue
+}
+html {
+    scroll-behavior: smooth;
+}
+
+
+/* Navbar */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background: #111;
+}
+
+
+
+.logo {
+    color: white;
+    font-size: 1.5rem;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+}
+
+
+.navbar a:hover {
+    color: dodgerblue;
+}
+
+.hero {
+    text-align: center;
+    padding: 120px 20px;
+    background: url('hero.jpg') no-repeat center center/cover;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    text-shadow: 0px 0px 10px rgba(0,0,0,0.6);
+}
+
+.hero p {
+    font-size: 1.2rem;
+    text-shadow: 0px 0px 10px rgba(0,0,0,0.5);
+}
+
+.hero-btn {
+    margin-top: 20px;
+    padding: 14px 28px;
+    background: dodgerblue;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+
+.hero-btn:hover {
+    background: #006cd6;
+}
+.services {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.services h2 {
+    font-size: 2.2rem;
+    margin-bottom: 40px;
+}
+
+.service-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.service-card {
+    background: white;
+    padding: 20px;
+    width: 260px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+}
+
+.service-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.service-card p {
+    color: #555;
+}
+@media (max-width: 600px) {
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .service-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .navbar ul {
+        display: none;
+    }
+}
+/* Contact Section */
+.contact {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.contact h2 {
+    font-size: 2.2rem;
+    margin-bottom: 30px;
+}
+
+form {
+    max-width: 400px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+form input, form textarea {
+    padding: 12px;
+    border: 1px solid #aaa;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+form button {
+    padding: 14px;
+    background: dodgerblue;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: #006cd6;
+}
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: 0.8s ease-in-out;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+.dark-toggle {
+    padding: 8px 16px;
+    background: white;
+    color: black;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.dark-toggle:hover {
+    background: #ddd;
+}
+
+/* Dark Mode */
+.dark-mode {
+    background: #111;
+    color: white;
+}
+
+.dark-mode .navbar {
+    background: #222;
+}
+
+.dark-mode .service-card {
+    background: #222;
+    color: white;
+}
+
+.dark-mode form input,
+.dark-mode form textarea {
+    background: #333;
+    color: white;
+    border: 1px solid #555;
+}
+
+.dark-mode .hero-btn {
+    background: black;
+}
+.footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+}
+
+.dark-mode .footer {
+    background: #222;
+}
+
+
